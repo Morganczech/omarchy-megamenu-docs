@@ -23,7 +23,7 @@ omarchy-shell shell toggle gruut.megamenu
 - **Notes**, plain Markdown files in a folder you choose, edited in the [Note space](/notes/).
 - **Bookmark import** from installed browsers, and a browser add-on that saves the tab you have open.
 
-Bookmarks, categories, and commands stay in `~/.local/share/omarchy-megamenu/data.json`. The language control in the chevron menu cycles Auto, EN, and CS.
+Bookmarks, categories, and commands stay in `~/.local/share/omarchy-megamenu/data.json`. Use the gear to set the language. See [what’s new in 1.4.0](/whats-new/).
 
 [Install it](/install/) with one command. Saving the tab you are reading is the step with two parts: the [add-on and the local helper](/save-page/).
 

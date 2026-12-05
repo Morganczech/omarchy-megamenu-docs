@@ -28,7 +28,7 @@ omarchy-shell shell toggle gruut.megamenu
 
 ## Globální zkratka
 
-Tlačítko **Nastavit zkratku** v horní liště naváže zkratku v Hyprlandu, třeba `SUPER + M` nebo `ALT + SPACE`. Uložením se do `~/.config/hypr/bindings.lua` zapíše blok omaplug. Než zkratku uložíš, Megamenu ten soubor nemění.
+Tlačítko **Nastavit zkratku** v nastavení naváže zkratku v Hyprlandu, třeba `SUPER + M` nebo `ALT + SPACE`. Uložením se do `~/.config/hypr/bindings.lua` zapíše blok omaplug. Než zkratku uložíš, Megamenu ten soubor nemění.
 
 Stejný dialog má samostatný řádek pro zkratku nové poznámky. Navržené klávesy jsou `SUPER + N`. Uložení toho řádku zapíše druhý blok a nenahradí zkratku, která otevírá menu. Co dělá, je na stránce [Poznámky](/cs/notes/).
 

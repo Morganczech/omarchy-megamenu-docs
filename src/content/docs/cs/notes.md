@@ -36,12 +36,12 @@ Kategorie poznámek jsou ve stejném filtru pod hledáním jako v ostatních pro
 
 ## Najít poznámku
 
-Psaní v libovolném prostoru hledá název poznámky, jméno souboru nebo štítek. Výběr shody ji otevře v prostoru Note. Tělo souboru se neprohledává.
+Psaní v libovolném prostoru hledá název poznámky, jméno souboru nebo štítek. Výběr shody ji otevře v prostoru Note. Obsah všech poznámek můžeš hledat přes [volitelné hledání s `#`](/cs/search/#hledání-v-obsahu-poznámek). V otevřené poznámce hledej pomocí `Ctrl+F`.
 
 ## Nová poznámka odkudkoli
 
-**Super+N** je vypnuté, dokud ho nezapneš. Otevři dialog zkratky z horní lišty, použij řádek zkratky poznámky a ulož ho. Do `~/.config/hypr/bindings.lua` se zapíše samostatný blok a nová poznámka se otevře i když menu už běží. Uvnitř prostoru Note totéž udělá `Ctrl+N` bez té vazby.
+**Super+N** je vypnuté, dokud ho nezapneš. Otevři nastavení ozubeným kolem a přejdi ke zkratkám, použij řádek zkratky poznámky a ulož ho. Do `~/.config/hypr/bindings.lua` se zapíše samostatný blok a nová poznámka se otevře i když menu už běží. Uvnitř prostoru Note totéž udělá `Ctrl+N` bez té vazby.
 
 ## Další akce
 
-Horní řada je zkratka, **+ Položka**, **+ Kategorie**, zavření a šipka. **Ukládání stránek**, jazyk a **Import** jsou pod šipkou, v každém prostoru.
+Ozubené kolo v horní liště otevře **Nastavení**. Odtud spravuješ složky a index poznámek, zkratky, jazyk, ukládání stránek i import záložek.

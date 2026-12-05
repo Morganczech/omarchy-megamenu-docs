@@ -23,7 +23,7 @@ omarchy-shell shell toggle gruut.megamenu
 - **Poznámky**, obyčejné Markdown soubory ve složce, kterou si vybereš, v [prostoru Note](/cs/notes/).
 - **Import záložek** z nainstalovaných prohlížečů a doplněk, který uloží otevřenou kartu.
 
-Záložky, kategorie a příkazy jsou v `~/.local/share/omarchy-megamenu/data.json`. Přepínač jazyka pod šipkou střídá Auto, EN a CS.
+Záložky, kategorie a příkazy jsou v `~/.local/share/omarchy-megamenu/data.json`. Jazyk nastavíš přes ozubené kolo. Podívej se, [co je nového ve verzi 1.4.0](/cs/whats-new/).
 
 [Instalace](/cs/install/) je jeden příkaz. Uložení karty, kterou právě čteš, má dvě části: [doplněk a místního pomocníka](/cs/save-page/).
 

@@ -39,6 +39,7 @@ export default defineConfig({
 					translations: { cs: 'Začátek' },
 					items: [
 						{ label: 'Introduction', slug: 'index', translations: { cs: 'Úvod' } },
+						{ label: "What's new", slug: 'whats-new', translations: { cs: 'Co je nového' } },
 						{
 							label: 'Install and remove',
 							slug: 'install',

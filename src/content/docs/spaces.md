@@ -5,6 +5,10 @@ description: Organize links, feeds, and apps into spaces, pin six orbit slots, a
 
 A space is one set of links, feeds, and apps. The examples people start from are along the lines of Dev Matrix, Homelab & Infra, Live Pulse, and Personal. Switch with `Tab` and `Shift+Tab`, or click the space in the top bar. Create, rename, and delete spaces from that bar.
 
+## Zen Browser spaces
+
+When editing a MegaMenu space, set **Zen Browser space** to the exact space name in Zen. If Zen is installed, links without an explicit browser choice open in that Zen space. Leave the field empty to use the system default browser.
+
 ## Quick Access Orbit
 
 Each space has six slots. Pin a web link, an Omarchy action, a local application, or a shell command, then launch it with `1` through `6` while search is empty. The Note space does not show this strip. A pin there keeps a [note](/notes/) at the top of the list.

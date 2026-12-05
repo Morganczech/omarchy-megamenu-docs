@@ -36,12 +36,12 @@ Note categories use the same filter row under the search field as other spaces. 
 
 ## Find a note
 
-Typing in any space matches a note's title, file name, or badge. Choosing a match opens it in the Note space. The body of the file is not searched.
+Typing in any space matches a note's title, file name, or badge. Choosing a match opens it in the Note space. Use [optional `#` search](/search/#search-note-contents) to search across note contents. Press `Ctrl+F` in the editor to find text in the open note.
 
 ## A new note from anywhere
 
-**Super+N** is off until you turn it on. Open the shortcut dialog from the top bar, use the note-shortcut row, and save it. That writes a separate block in `~/.config/hypr/bindings.lua` and opens a new note even when the menu is already open. Inside the Note space, `Ctrl+N` does the same thing without that binding.
+**Super+N** is off until you turn it on. Open Settings from the gear and go to shortcuts, use the note-shortcut row, and save it. That writes a separate block in `~/.config/hypr/bindings.lua` and opens a new note even when the menu is already open. Inside the Note space, `Ctrl+N` does the same thing without that binding.
 
 ## More actions
 
-The top row is the shortcut, **+ Item**, **+ Category**, close, and a chevron. **Page save**, the language, and **Import** are inside the chevron, in every space.
+The gear in the top bar opens **Settings**, where you can manage note folders and the index, shortcuts, language, page saving, and bookmark imports.

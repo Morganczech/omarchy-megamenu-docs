@@ -28,7 +28,7 @@ omarchy-shell shell toggle gruut.megamenu
 
 ## Global shortcut
 
-The **Set shortcut** button in the top bar binds a Hyprland shortcut, such as `SUPER + M` or `ALT + SPACE`. Saving it writes an omaplug block into `~/.config/hypr/bindings.lua`. Until you save, Megamenu leaves that file alone.
+The **Set shortcut** button in Settings binds a Hyprland shortcut, such as `SUPER + M` or `ALT + SPACE`. Saving it writes an omaplug block into `~/.config/hypr/bindings.lua`. Until you save, Megamenu leaves that file alone.
 
 The same dialog has a separate row for a new-note shortcut. The suggested keys are `SUPER + N`. Saving that row writes a second block and does not replace the shortcut that opens the menu. [Notes](/notes/) describes what it does.
 

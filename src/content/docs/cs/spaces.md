@@ -5,6 +5,10 @@ description: Rozděl odkazy, feedy a aplikace do prostorů, připni šest slotů
 
 Prostor je jedna sada odkazů, feedů a aplikací. Na začátku dávají smysl názvy jako Dev Matrix, Homelab & Infra, Live Pulse nebo Personal. Přepínáš `Tab` a `Shift+Tab`, nebo kliknutím na prostor v horní liště. Vytvoření, přejmenování a smazání prostoru je na téže liště.
 
+## Prostory v Zen Browseru
+
+Při úpravě prostoru v MegaMenu vyplň **Prostor Zen Browseru** přesným názvem prostoru v Zenu. Pokud je Zen nainstalovaný, odkazy bez vlastního výběru prohlížeče se otevřou v nastaveném prostoru Zenu. Prázdné pole ponechá systémový výchozí prohlížeč.
+
 ## Quick Access Orbit
 
 Každý prostor má šest slotů. Připni webový odkaz, akci Omarchy, lokální aplikaci nebo příkaz v shellu a spusť ho klávesou `1` až `6`, dokud je hledání prázdné. Prostor Note tenhle pruh neukazuje. Pin tam nechá [poznámku](/cs/notes/) nahoře v seznamu.
